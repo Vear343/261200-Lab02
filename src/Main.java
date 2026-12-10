@@ -16,7 +16,7 @@ public class Main {
         hp1Book.updatePrice(32000.00);
         System.out.println(hp1Book.getDetails() + "\n");
 
-        hp1Book.applyDiscount(50);
+        hp1Book.applyDiscount(150);
         System.out.println(hp1Book.getDetails());
     }
 }
