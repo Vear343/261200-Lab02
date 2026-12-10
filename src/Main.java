@@ -11,9 +11,12 @@ public class Main {
         System.out.println(unknownBook.getDetails());
 
         Book hp1Book = new Book("Harry Potter and the Philosopher's Stone", "J.K. Rowling", 350.00);
-        System.out.println(hp1Book.getDetails());
+        System.out.println(hp1Book.getDetails() + "\n");
 
         hp1Book.updatePrice(32000.00);
+        System.out.println(hp1Book.getDetails() + "\n");
+
+        hp1Book.applyDiscount(50);
         System.out.println(hp1Book.getDetails());
     }
 }

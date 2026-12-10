@@ -30,4 +30,20 @@ public class Book {
             System.out.println("\n!!INVALID PRICE CHANGE!!\n");
         }
     }
+
+    public void applyDiscount(double dscunt_per){
+        if (dscunt_per > 0 && dscunt_per < 100){
+            this.price = this.price * (1 - dscunt_per/100);
+            System.out.println("DISCOUNT: " + dscunt_per + "%");
+        }else{
+            System.out.println("--------------------------------------------------");
+            System.out.println("!!DISCOUNT MUST BE BETWEEN 0 AND 100!!");
+            if (dscunt_per == 100){
+                System.out.println("You're not allowed to give away books for free!");
+            } else if (dscunt_per == 0) {
+                System.out.println("It the same price bruh!");
+            }
+            System.out.println("--------------------------------------------------");
+        }
+    }
 }
